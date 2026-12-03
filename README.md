@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/567c7a1c-e600-4926-ba32-6d818c24411b
+
 # SkillChain
 
 SkillChain is a decentralized skill verification and talent management platform. It features a modern React client, an Express/MongoDB REST API, AI-assisted resume parsing, job matching, an interactive career chatbot, and EVM-backed credential verification on the local Hardhat blockchain.
